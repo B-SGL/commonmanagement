@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "game": "hamster",
+  "seq": 1,
+  "send_id": "hamster-0001-261128-105911",
+  "issued_at": "2026-11-28T01:59:11Z",
+  "min_version": "",
+  "latest_version": "",
+  "store_url": "",
+  "maintenance": {
+    "on": false,
+    "block": false,
+    "start": "",
+    "end": "",
+    "title": {
+      "ko": "",
+      "en": ""
+    },
+    "body": {
+      "ko": "",
+      "en": ""
+    }
+  },
+  "notices": [],
+  "mails": []
+}
