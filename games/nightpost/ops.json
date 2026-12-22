@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "game": "nightpost",
+  "seq": 1,
+  "send_id": "nightpost-0001-261222-172813",
+  "issued_at": "2026-12-22T08:28:13Z",
+  "min_version": "",
+  "latest_version": "",
+  "store_url": "",
+  "maintenance": {
+    "on": false,
+    "block": false,
+    "start": "",
+    "end": "",
+    "title": {
+      "ko": "",
+      "en": ""
+    },
+    "body": {
+      "ko": "",
+      "en": ""
+    }
+  },
+  "notices": [],
+  "mails": []
+}
