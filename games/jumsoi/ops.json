@@ -1,9 +1,9 @@
 {
   "format": 1,
   "game": "jumsoi",
-  "seq": 11,
-  "send_id": "jumsoi-0011-261108-232806",
-  "issued_at": "2026-11-08T14:28:06Z",
+  "seq": 12,
+  "send_id": "jumsoi-0012-261222-174815",
+  "issued_at": "2026-12-22T08:48:15Z",
   "min_version": "",
   "latest_version": "",
   "store_url": "",
@@ -23,6 +23,32 @@
   },
   "notices": [],
   "mails": [
+    {
+      "id": "m202612221743ljt",
+      "sent_in": "jumsoi-0012-261222-174815",
+      "start": "2026-12-22T08:43:00Z",
+      "end": "2026-12-25T08:43:00Z",
+      "to": [],
+      "min_stage": 0,
+      "min_version": "1.50",
+      "title": {
+        "ko": "선물공지 테스트 20261222",
+        "en": ""
+      },
+      "body": {
+        "ko": "선물공지 테스트 20261222 17:43",
+        "en": ""
+      },
+      "rewards": [
+        {
+          "type": "dia",
+          "amount": 1
+        }
+      ],
+      "to_h": [
+        "ba6c076fd90ca21a006f490a59802a88"
+      ]
+    },
     {
       "id": "m202611082328a33",
       "sent_in": "jumsoi-0011-261108-232806",
