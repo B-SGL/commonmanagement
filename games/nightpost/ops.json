@@ -1,9 +1,9 @@
 {
   "format": 1,
   "game": "nightpost",
-  "seq": 3,
-  "send_id": "nightpost-0003-261224-172733",
-  "issued_at": "2026-12-24T08:27:33Z",
+  "seq": 4,
+  "send_id": "nightpost-0004-261224-200248",
+  "issued_at": "2026-12-24T11:02:48Z",
   "min_version": "",
   "latest_version": "",
   "store_url": "",
@@ -23,6 +23,27 @@
   },
   "notices": [],
   "mails": [
+    {
+      "id": "m202612242002dv0",
+      "sent_in": "nightpost-0004-261224-200248",
+      "start": "2026-12-24T11:02:00Z",
+      "end": "2026-12-27T11:02:00Z",
+      "to": [],
+      "min_stage": 0,
+      "min_version": "0.1",
+      "title": {
+        "ko": "부엉이우체부 출시를 축하해요! test",
+        "en": ""
+      },
+      "body": {
+        "ko": "부엉이우체부에 와 주셔서 고마워요.\n출시 기념 선물을 드려요. 즐거운 시간 보내세요!",
+        "en": ""
+      },
+      "rewards": [],
+      "to_h": [
+        "d3c084abfe3afc008449b444fa4306d1"
+      ]
+    },
     {
       "id": "m202612241726a3z",
       "sent_in": "nightpost-0003-261224-172733",
