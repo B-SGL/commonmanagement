@@ -1,9 +1,9 @@
 {
   "format": 1,
   "game": "nightpost",
-  "seq": 2,
-  "send_id": "nightpost-0002-261224-172641",
-  "issued_at": "2026-12-24T08:26:41Z",
+  "seq": 3,
+  "send_id": "nightpost-0003-261224-172733",
+  "issued_at": "2026-12-24T08:27:33Z",
   "min_version": "",
   "latest_version": "",
   "store_url": "",
@@ -23,6 +23,32 @@
   },
   "notices": [],
   "mails": [
+    {
+      "id": "m202612241726a3z",
+      "sent_in": "nightpost-0003-261224-172733",
+      "start": "2026-12-24T08:26:00Z",
+      "end": "2026-12-27T08:26:00Z",
+      "to": [],
+      "min_stage": 0,
+      "min_version": "0.1",
+      "title": {
+        "ko": "선물공지 테스트 20261224 테스트2",
+        "en": ""
+      },
+      "body": {
+        "ko": "선물공지 테스트 20261224 테스트2",
+        "en": ""
+      },
+      "rewards": [
+        {
+          "type": "silver",
+          "amount": 10000
+        }
+      ],
+      "to_h": [
+        "e30c7177415c7b15b7d2b1b58032d63b"
+      ]
+    },
     {
       "id": "m202612241726ica",
       "sent_in": "nightpost-0002-261224-172641",
